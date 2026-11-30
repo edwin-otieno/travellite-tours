@@ -160,14 +160,13 @@ p {
   height: var(--nav-h);
   display: flex;
   align-items: center;
-  backdrop-filter: blur(14px);
-  background: rgba(247, 249, 245, 0.82);
+  background: #f6f9f5;
   border-bottom: 1px solid var(--line);
-  transition: background 0.3s ease;
+  transition: box-shadow 0.3s ease;
 }
 
 .site-header.scrolled {
-  background: rgba(247, 249, 245, 0.95);
+  background: #f6f9f5;
   box-shadow: 0 8px 30px rgba(19, 38, 29, 0.06);
 }
 
@@ -1169,7 +1168,7 @@ p {
   .nav-links {
     position: fixed;
     inset: var(--nav-h) 0 auto;
-    background: rgba(247, 249, 245, 0.98);
+    background: #f6f9f5;
     flex-direction: column;
     align-items: stretch;
     padding: 1.25rem 1.5rem 1.5rem;
