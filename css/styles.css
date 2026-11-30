@@ -274,13 +274,15 @@ p {
   width: auto;
   max-width: min(340px, 72vw);
   object-fit: contain;
-  filter: drop-shadow(0 1px 2px rgba(19, 38, 29, 0.12));
+  border-radius: 8px;
+  filter: drop-shadow(0 1px 2px rgba(19, 38, 29, 0.08));
 }
 
 .site-footer .logo-img {
   height: 52px;
   max-width: 300px;
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.25));
+  border-radius: 8px;
+  filter: none;
 }
 
 @media (max-width: 760px) {
@@ -377,7 +379,7 @@ p {
   width: min(100% - 2.5rem, var(--max));
   margin: 0 auto;
   padding: 4rem 0 5rem;
-  max-width: 44rem;
+  text-align: left;
   animation: riseIn 0.9s ease both;
 }
 
@@ -389,7 +391,7 @@ p {
   margin-bottom: 0.95rem;
   color: var(--white);
   text-shadow: 0 8px 40px rgba(0, 0, 0, 0.25);
-  max-width: 18ch;
+  max-width: 22ch;
   line-height: 1.12;
 }
 
