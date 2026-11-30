@@ -14,6 +14,19 @@
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
   }
+
+  const scrollTopBtn = document.querySelector('[data-scrolltop]');
+  if (scrollTopBtn) {
+    const syncScrollTop = () => {
+      scrollTopBtn.classList.toggle('is-visible', window.scrollY > 420);
+    };
+    syncScrollTop();
+    window.addEventListener('scroll', syncScrollTop, { passive: true });
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
   const params = new URLSearchParams(window.location.search);
   const tour = params.get('tour');
   const select = document.getElementById('tour-select');

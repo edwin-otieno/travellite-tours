@@ -270,23 +270,23 @@ p {
 
 .logo-img {
   display: block;
-  height: 72px;
+  height: 64px;
   width: auto;
-  max-width: min(220px, 42vw);
+  max-width: min(280px, 58vw);
   object-fit: contain;
   filter: drop-shadow(0 1px 2px rgba(19, 38, 29, 0.12));
 }
 
 .site-footer .logo-img {
-  height: 64px;
-  max-width: 200px;
+  height: 56px;
+  max-width: 240px;
   filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.25));
 }
 
 @media (max-width: 760px) {
   .logo-img {
-    height: 56px;
-    max-width: min(160px, 48vw);
+    height: 48px;
+    max-width: min(210px, 62vw);
   }
 }
 
@@ -377,20 +377,20 @@ p {
   width: min(100% - 2.5rem, var(--max));
   margin: 0 auto;
   padding: 4rem 0 5rem;
-  max-width: 38rem;
+  max-width: 44rem;
   animation: riseIn 0.9s ease both;
 }
 
 .hero-brand {
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 6vw, 4.1rem);
+  font-size: clamp(1.85rem, 4.6vw, 3.35rem);
   font-weight: 700;
-  letter-spacing: -0.04em;
-  margin-bottom: 0.85rem;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.95rem;
   color: var(--white);
   text-shadow: 0 8px 40px rgba(0, 0, 0, 0.25);
-  max-width: 12ch;
-  line-height: 1.05;
+  max-width: 18ch;
+  line-height: 1.12;
 }
 
 .hero-headline {
@@ -403,9 +403,10 @@ p {
 }
 
 .hero-support {
-  color: rgba(255, 255, 255, 0.78);
-  max-width: 38ch;
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 46ch;
   margin-bottom: 1.75rem;
+  font-size: clamp(0.98rem, 1.6vw, 1.08rem);
 }
 
 .hero-actions {
@@ -1201,6 +1202,69 @@ p {
 
   .section {
     padding: 3.75rem 0;
+  }
+}
+
+/* Floating WhatsApp + scroll top */
+.float-whatsapp,
+.float-scrolltop {
+  position: fixed;
+  right: 1.15rem;
+  z-index: 80;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: none;
+  cursor: pointer;
+  color: var(--white);
+  box-shadow: 0 12px 28px rgba(19, 38, 29, 0.28);
+  transition: transform 0.2s ease, opacity 0.2s ease, background 0.2s ease;
+}
+
+.float-whatsapp {
+  bottom: 1.25rem;
+  background: #25d366;
+}
+
+.float-whatsapp:hover {
+  transform: translateY(-2px) scale(1.04);
+  background: #1ebe57;
+}
+
+.float-scrolltop {
+  bottom: 5.1rem;
+  background: var(--forest);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+}
+
+.float-scrolltop.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.float-scrolltop:hover {
+  background: var(--canopy);
+}
+
+@media (max-width: 760px) {
+  .float-whatsapp,
+  .float-scrolltop {
+    width: 48px;
+    height: 48px;
+    right: 0.9rem;
+  }
+
+  .float-whatsapp {
+    bottom: 1rem;
+  }
+
+  .float-scrolltop {
+    bottom: 4.6rem;
   }
 }
 
